@@ -1,0 +1,5 @@
+---
+# tasks file for roles/test
+- name:  Test task
+  ansible.builtin.debug:
+    msg:  Hello World!
